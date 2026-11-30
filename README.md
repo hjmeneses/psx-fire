@@ -35,6 +35,10 @@ cmake --build --preset windows-x64
 cmake --install build_x64 --config RelWithDebInfo --prefix release
 ```
 
+## macOS y Linux
+
+El plugin se compila en CI para macOS y Ubuntu con cada cambio. Además, su efecto de GPU (`data/effects/psx-fire.effect`) se revisó sin abrir OBS con la misma traducción a GLSL que hace OBS en macOS y Linux, compilando el resultado con glslang (el compilador de referencia de OpenGL), y con el compilador de Direct3D: compila en los dos. Falta probarlo en una Mac o en Linux de verdad; si algo se ve distinto ahí, abre un issue.
+
 ## Transparencia y uso de IA
 
 Siguiendo las [directrices de recursos de OBS](https://obsproject.com/forum/resources/) y la [política de IA de OBS Studio](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.md#aimachine-learning-policy):
@@ -60,6 +64,10 @@ An OBS Studio source with the fire from the title screen of the PlayStation port
 **Download:** [latest release](https://github.com/hjmeneses/psx-fire/releases/latest) (built for OBS 33). Windows: with OBS closed, extract the zip into `C:\ProgramData\obs-studio\plugins`. Ubuntu: `sudo apt install ./psx-fire-<version>-x86_64-linux-gnu.deb`. macOS: install the `.pkg`. In a scene: **+ → PSX Fire**.
 
 **Build:** see the commands above (CMake 3.28+, Visual Studio 2022 with C++).
+
+### macOS and Linux
+
+The plugin is built in CI for macOS and Ubuntu on every change. Its GPU effect (`data/effects/psx-fire.effect`) was also checked without opening OBS, using the same GLSL translation OBS performs on macOS and Linux and compiling the result with glslang (the OpenGL reference compiler), as well as with the Direct3D compiler: it compiles on both. It still needs a try on a real Mac or Linux machine; if something looks different there, please open an issue.
 
 ### Development Transparency & AI Disclosure
 
