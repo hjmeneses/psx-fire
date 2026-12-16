@@ -1,0 +1,16 @@
+{
+  "display_name": "PSX Fire",
+  "id": "com.github.hjmeneses.psx-fire",
+  "version": "@PLUGIN_VERSION@",
+  "authors": ["hjmeneses"],
+  "name": "psx-fire",
+  "description": "The fire from DOOM (PSX) as a native OBS Studio source",
+  "os_arch": "windows-x64, macos, ubuntu-x86_64",
+  "urls": {
+    "repository": "https://github.com/hjmeneses/psx-fire",
+    "website": "https://github.com/hjmeneses/psx-fire",
+    "support": "https://github.com/hjmeneses/psx-fire/issues"
+  },
+  "has_banner": false,
+  "has_icon": false
+}
