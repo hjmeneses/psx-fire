@@ -13,7 +13,7 @@ Fuente para OBS Studio con el fuego de la pantalla de título del DOOM de PlaySt
 - Opción **Orden clásico (PSX)** para recorrer la cuadrícula exactamente como el código original.
 - No simula nada mientras la fuente no se ve.
 
-**Estado:** versión 0.1.1, probada en OBS 33 en Windows y en Ubuntu 26.04 (WSL). El paquete de macOS sale del mismo código pero no se ha probado.
+**Estado:** versión 0.1.2, probada en OBS 33 en Windows y en Ubuntu 26.04 (WSL). El paquete de macOS sale del mismo código pero no se ha probado.
 
 ## Descarga e instalación
 
@@ -65,7 +65,7 @@ An OBS Studio source with the fire from the title screen of the PlayStation port
 - **Classic order (PSX)** option to walk the grid exactly like the original code.
 - It simulates nothing while the source is not visible.
 
-**Status:** version 0.1.1, tested in OBS 33 on Windows and on Ubuntu 26.04 (WSL). The macOS package is built from the same code but untested.
+**Status:** version 0.1.2, tested in OBS 33 on Windows and on Ubuntu 26.04 (WSL). The macOS package is built from the same code but untested.
 
 ### Download and install
 
